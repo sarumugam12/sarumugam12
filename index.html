@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('image2.jpg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .overlay {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 24px;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+      color: #555;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 12px;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #0056b3;
+    }
+
+    .btn-secondary {
+      background-color: #6c757d;
+    }
+
+    .btn-secondary:hover {
+      background-color: #5a6268;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="overlay">
+    <h2>Register Student</h2>
+    <form action="student" method="post">
+      <label for="name">Name</label>
+      <input type="text" name="name" id="name" required>
+
+      <label for="class">Class</label>
+      <input type="text" name="class" id="class" required>
+
+      <label for="dept">Department</label>
+      <input type="text" name="dept" id="dept" required>
+
+      <label for="phone">Phone</label>
+      <input type="text" name="phone" id="phone" required>
+
+      <label for="regno">Reg No</label>
+      <input type="text" name="regno" id="regno" required>
+
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" required>
+
+      <input class="btn" type="submit" value="Submit">
+    </form>
+
+    <form action="list" method="get">
+      <input class="btn btn-secondary" type="submit" value="Show All Students">
+    </form>
+  </div>
+
+</body>
+</html>
